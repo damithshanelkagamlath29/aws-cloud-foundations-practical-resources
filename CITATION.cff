@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these independent educational resources, please cite this repository."
+title: "AWS Cloud Foundations: Practical Lab Study Resources"
+authors:
+  - family-names: Gamlath
+    given-names: "G. R. Damith Shanelka"
+type: software
+license: CC-BY-NC-SA-4.0
+repository-code: "https://github.com/damithshanelkagamlath29/aws-cloud-foundations-practical-resources"

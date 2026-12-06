@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
+<title id="title">AWS Cloud Foundations Practical Lab Study Resources</title>
+<desc id="desc">A navy and blue educational banner with orange accents and a cloud network illustration.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#172536"/><stop offset="1" stop-color="#263f59"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF9900"/><stop offset="1" stop-color="#FFC15A"/></linearGradient>
+</defs>
+<rect width="1600" height="420" rx="24" fill="url(#bg)"/>
+<circle cx="1350" cy="65" r="220" fill="#1F5C99" opacity=".22"/>
+<circle cx="1510" cy="350" r="260" fill="#FF9900" opacity=".08"/>
+<path d="M0 360 C300 310 430 430 720 360 S1180 300 1600 360" fill="none" stroke="#5d7f9e" stroke-width="2" opacity=".35"/>
+<g transform="translate(1130 90)" fill="none" stroke="#FFB13B" stroke-width="5" opacity=".9">
+ <path d="M80 120 C25 120 20 55 75 45 C95 -5 175 -2 190 42 C250 30 280 90 245 120 Z"/>
+ <path d="M135 120 V185 M75 185 H195 M75 185 V225 M195 185 V225" />
+ <rect x="44" y="225" width="62" height="42" rx="8"/><rect x="164" y="225" width="62" height="42" rx="8"/>
+ <path d="M135 185 V205 H75 M135 205 H195"/>
+</g>
+<text x="100" y="120" fill="#FFB13B" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" letter-spacing="5">INDEPENDENT STUDY COLLECTION</text>
+<text x="100" y="205" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700">AWS CLOUD FOUNDATIONS</text>
+<text x="100" y="275" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="400">Practical Lab Study Resources</text>
+<rect x="100" y="320" width="430" height="6" rx="3" fill="url(#accent)"/>
+<text x="100" y="370" fill="#D6E0EA" font-family="Arial, Helvetica, sans-serif" font-size="22">6 labs  •  18 PDF resources  •  Learning and revision</text>
+</svg>
